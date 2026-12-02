@@ -1,0 +1,6 @@
+_podman_pkg_group:
+  install:
+    system:
+      - crun
+      - fuse-overlayfs
+      - podman
