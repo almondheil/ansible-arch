@@ -3,7 +3,6 @@ _niri_pkg_group:
     system:
       - brightnessctl
       - fprintd
-      - fuzzel
       - gdm
       - gnome-keyring
       - interception-caps2esc
@@ -18,6 +17,7 @@ _niri_pkg_group:
       - playerctl
       - polkit-kde-agent
       - power-profiles-daemon
+      - rofi
       - swaybg
       - swayidle
       - swaylock
